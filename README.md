@@ -38,7 +38,7 @@ branch.
 | gccgo-16 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-15 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-14 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
-| gccgo-13 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
+| gccgo-13 | ✅ | ✅ | — | ✅ | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/46445120105/job/141940390659 "failure") |
 | gccgo-12 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-11 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-10 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
