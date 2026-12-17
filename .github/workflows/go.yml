@@ -55,6 +55,7 @@ jobs:
           - '1.25'
           - '1.26'
           - '1.27'
+          - '1.28.0-rc.1'
         exclude:
           # Support for s390x was added in Go1.7. See https://go.dev/doc/go1.7#ports.
           - arch: s390x
